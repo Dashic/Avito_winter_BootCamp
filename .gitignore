@@ -1,0 +1,6 @@
+# В репозиторий входят только файлы решения.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/solution.ipynb
